@@ -264,3 +264,51 @@ This lab demonstrates:
 ✅ Knowledge of modern vs legacy authentication
 
 Why it matters: Modern web apps use OIDC/OAuth 2.0. This lab proves you understand real-world authentication, not just theory.
+
+Lab Details
+Duration: ~1 hour (testing + documentation)
+Tools Used:
+
+Auth0 (OIDC Identity Provider)
+oidcdebugger.com (OIDC testing tool)
+jwt.io (JWT decoding)
+Browser DevTools (traffic capture)
+
+Testing Date: May 22, 2026
+Documentation Date: May 22-23, 2026
+
+Next Steps in IAM Journey
+After OIDC, related concepts to learn:
+
+Refresh Tokens — Getting new access tokens without re-login
+JWT Rotation — Issuing new tokens before old ones expire
+Introspection — Validating tokens with the IdP
+Device Authorization Grant — Authentication on devices without keyboards
+FAPI — Financial API (highly secured OIDC variant)
+Mutual TLS — Certificate-based authentication for APIs
+
+
+Files in This Repository
+
+README.md — This file (complete documentation)
+docs/screenshots/ — 6 screenshots showing the complete flow
+docs/oidc-tokens-example.txt — Example ID and Access tokens
+
+
+How to Use This Repository
+
+For Learning: Read this README to understand OIDC and JWT
+For Interviews: Reference the Q&A section and explain OIDC flow
+For Portfolio: Show this to recruiters to prove modern auth knowledge
+For Reference: Use as reference when implementing OIDC in future projects
+
+
+Last Updated: May 22, 2026
+Status: ✅ Complete and tested
+Next Lab: GitHub Portfolio Assembly (Lab 4)
+
+Attribution
+Testing Tool: oidcdebugger.com — Created by Nate Barbettini
+Token Decoder: jwt.io — Auth0
+IdP: Auth0
+Standards: OpenID Connect | OAuth 2.0 | RFC 7519 (JWT)
